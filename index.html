@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>დავალება 20</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- 1. ციფრული საათი -->
+    <section class="clock-section">
+      <div id="clock" class="clock">00:00:00 AM</div>
+    </section>
+
+    <!-- 2. სლაიდერი -->
+    <section class="slider-section">
+      <div class="slider-container" id="slider">
+        <button class="nav-btn prev-btn" id="prevBtn">&lt;</button>
+        <img id="slide-img" src="images/slide1.jpg" alt="Slide Image" />
+        <button class="nav-btn next-btn" id="nextBtn">&gt;</button>
+        
+        <div class="dots-container" id="dotsContainer"></div>
+      </div>
+    </section>
+
+    <!-- 3. Countdown ტაიმერი -->
+    <section class="countdown-section">
+      <h2>მომდევნო ლექციამდე დარჩენილი დრო</h2>
+      <div id="countdown" class="countdown-display">
+        <div class="time-box"><span id="days">00</span><label>დღე</label></div>
+        <div class="time-box"><span id="hours">00</span><label>საათი</label></div>
+        <div class="time-box"><span id="minutes">00</span><label>წუთი</label></div>
+        <div class="time-box"><span id="seconds">00</span><label>წამი</label></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
